@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+
+<body>
+    <h1>FORMS IN HTML</h1>
+    <FORM>
+        <div>
+            <label for="name">NAME</label>
+            <INPUT id="name" type="text" placeholder="enter name" required></INPUT>
+        </div>
+        <div>
+            <label for="ph">PHONE NUMBER</label>
+            <input id="ph" type="tel" placeholder="enter phone" required></input>
+        </div>
+        <div>
+            <label for="email">ENTER EMAIL</label>
+            <INPUT id="email" type="email" placeholder="enter email" required></INPUT>
+            <div>
+                <label for="password">ENTER PASSWORD</label>
+                <input id="password" type="password" placeholder="enter password" required></input>
+            </div>
+            <div>
+                <label for="dob">ENTER DATE OF BIRTH</label>
+                <input id="dob" type="date" required>
+            </div>
+            <div>
+                <label for="gender">GENDER</label>
+                <SElect id="gender" required>
+                    <option value="" disabled selected>CHOOSE GENDER</option>
+                    <option value="male">MALE</option>
+                    <option value="female">FEMALE</option>
+                    <option value="others">OTHERS</option>
+                </SElect>
+            </div>
+            <DIV>
+                <p>SUBSCRIPTION PLAN</p>
+                <input id="basic" type="radio" name="SUBSCRIPTION" value="basic">
+                <label for="basic">basic</label>
+
+                <input id="premium" type="radio" name="SUBSCRIPTION" value="premium">
+                <label for="premium">premium</label>
+
+                <input id="vip" type="radio" name="SUBSCRIPTION" value="vip">
+                <label for="vip">vip</label>
+            </DIV>
+
+            <div>
+                <input id="terms" type="checkbox" required>
+                <label for="terms">I AGREE TO THE TERMS AND CONDITIONS</label>
+            </div>
+            <DIV>
+                <label for="comments">COMMENTS</label>
+                <textarea id="comments" placeholder="enter ur comment" rows="3"></textarea>
+            </DIV>
+            <div>
+                <button type="submit">submit</button>
+            </div>
+    </FORM>
+</body>
+
+</html>

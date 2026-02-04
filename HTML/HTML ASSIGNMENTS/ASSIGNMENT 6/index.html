@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Website Feedback Form</h1>
+    <form action="sql.com">
+        <label for="name">Name:</label>
+        <br>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="rating">Rate your Experience (1 = Poor,5 = excellent):</label>
+        <br>
+        <input type="radio" name="rating" id="1" value="1" required>
+        <label for="1">1</label>
+        <br>
+        <input type="radio" name="rating" id="2" value="2">
+        <label for="2">2</label>
+        <br>
+        <input type="radio" name="rating" id="3" value="3">
+        <label for="3">3</label>
+        <br>
+        <input type="radio" name="rating" id="4" value="4">
+        <label for="4">4</label>
+        <br>
+        <input type="radio" name="rating" id="5" value="5">
+        <label for="5">5</label>
+        <br><br>
+        <label for="feedback">Your Feedback:</label>
+        <br>
+        <textarea name="feedback" id="feedback" rows="4" cols="40"
+            placeholder="Write your comment here......"></textarea>
+        <br><br>
+        <label for="recommend">Would you recommend this site to others?</label>
+        <br>
+        <input type="checkbox" name="recommend" value="Yes" id="Yes">
+        <label for="Yes">Yes</label>
+        <input type="checkbox" name="recommend" value="No" id="No">
+        <label for="No">No</label>
+        <br><br>
+        <button>Send Feedback</button>
+    </form>
+</body>
+
+</html>

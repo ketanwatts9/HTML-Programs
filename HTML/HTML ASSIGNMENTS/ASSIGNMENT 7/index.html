@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Event Registration Form</h2>
+    <p>please fill out the form below to register for the event.</p>
+    <form action="sql.com">
+        <fieldset>
+            <legend>Personal Imformation</legend>
+            <label for="name">Full Name:</label>
+            <br>
+            <input type="text" id="name" name="name" placeholder="John Doe">
+            <br><br>
+            <label for="email">Email Address:</label>
+            <br>
+            <input type="email" id="email" name="email" placeholder="johndoe@example.com">
+            <br><br>
+            <label for="number">Phone Number:</label>
+            <br>
+            <input type="tel" id="number" name="number" placeholder="(123) 456-7890">
+            <br><br>
+            <label for="dob">Date Of Birth:</label>
+            <br>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Address Imformation</legend>
+            <label for="Address">Street Address:</label>
+            <br>
+            <input type="text" id="Address" name="Address" placeholder="123 Main St">
+            <br><br>
+            <label for="City">City:</label>
+            <br>
+            <input type="text" id="city" name="city">
+            <br><br>
+            <label for="State">State/Province:</label>
+            <br>
+            <input type="text" id="State" name="State">
+            <br><br>
+            <label for="ZIP">ZIP/Postal code:</label>
+            <br>
+            <input type="number" id="ZIP" name="ZIP">
+            <br><br>
+            <label for="country">Country</label>
+            <br>
+            <select name="country" id="country">
+                <option value="">--Select County--</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="Australia">Australia</option>
+                <option value="America">America</option>
+            </select>
+            <br><br>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Event Preferences</legend>
+            <label for="event">Select the sessions you would like to attend:</label>
+            <br>
+            <input type="checkbox" name="event" id="keynote">
+            <label for="keynote">Keynote Address</label>
+            <br>
+            <input type="checkbox" name="event" id="advance">
+            <label for="advance">Workshop: Advance Techniques</label>
+            <br>
+            <input type="checkbox" name="event" id="networking">
+            <label for="networking">Networking Event</label>
+            <br>
+            <input type="checkbox" name="event" id="panel">
+            <label for="panel">Panel Discussion: Industry Trends</label>
+            <br><br>
+            <label for="instructions">Dietary Instructions:</label>
+            <br>
+            <textarea name="instructions" id="instructions"
+                placeholder="Please mention any dietary reestrictions (if applicale)......" rows="4" cols="40"></textarea>
+            <br><br>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Emergency Constact Imformation</legend>
+            <label for="Emergencyname">Emergency Contact Name:</label>
+            <br>
+            <input type="text" id="Emergencyname" name="Emergencyname" placeholder="Jane Doe">
+            <br><br>
+            <label for="Emergencynumber">Emergency Contact Number:</label>
+            <br>
+            <input type="tel" id="Emergencynumber" name="Emergencynumber" placeholder="(123) 456-7890">
+            <br><br>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Payment Imformation</legend>
+            <label for="method">Select Payment Method:</label>
+            <br>
+            <select name="method" id="method">
+                <option value="">--Select Payment Method--</option>
+                <option value="UPI">UPI</option>
+                <option value="GPay">GPay</option>
+                <option value="PayTm">PayTm</option>
+                <option value="creditcard">Credit Card</option>
+                <option value="Bank Transffer">Bank Transffer</option>
+            </select>
+            <br><br>
+            <label for="credit">Credit Card Number (if applicable):</label>
+            <br>
+            <input type="tel" id="credit" name="credit" placeholder="1234 5678 9012 3456">
+            <br><br>
+            <label for="exp">Expiration Date:</label>
+            <br>
+            <input type="date" id="exp" name="exp">
+            <br><br>
+            <label for="code">CVV (3-digit code):</label>
+            <br>
+            <input type="number" maxlength="3">
+            <br><br>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Terms and Conditions</legend>
+            <br>
+            <input type="checkbox" id="terms" name="terms">
+            <br>
+            <label for="terms">I agree to the <a href="/Terms.html">Terms and Conditions</a></label>
+            <br><br>
+        </fieldset>
+        <br><br>
+        <button>Complete Registration</button>
+    </form>
+</body>
+
+</html>
